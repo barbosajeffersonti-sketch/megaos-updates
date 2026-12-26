@@ -1,10 +1,18 @@
 {
   "produto": "MegaOS",
-  "sequencia": 1,
+  "sequencia": 2,
   "data": "2026-12-26",
-  "nota": "Primeira publicação: atualizador oficial do MegaOS (validação do canal de atualizações).",
-  "reiniciar": false,
+  "nota": "Botão inicial oficial do MegaOS no dock: símbolo azul M/lobo, clicando abre todos os aplicativos (megaos-shell 1.5.1). Reinicie ou saia e entre de novo para o botão aparecer.",
+  "reiniciar": true,
   "pacotes": [
+    {
+      "nome": "megaos-shell",
+      "versao": "1.5.1",
+      "arquivo": "packages/megaos-shell_1.5.1_all.deb",
+      "tamanho": 517740,
+      "sha256": "f29d4ab4fcfe41b2db32fa7ed7794fcc7b6682f53cdfc77838574981c99eea62",
+      "descricao": "Dock e status do MegaOS com botão inicial oficial"
+    },
     {
       "nome": "megaos-updater",
       "versao": "1.0.1",
