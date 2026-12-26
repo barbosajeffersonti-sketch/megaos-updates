@@ -1,17 +1,17 @@
 {
   "produto": "MegaOS",
-  "sequencia": 2,
+  "sequencia": 3,
   "data": "2026-12-26",
-  "nota": "Botão inicial oficial do MegaOS no dock: símbolo azul M/lobo, clicando abre todos os aplicativos (megaos-shell 1.5.1). Reinicie ou saia e entre de novo para o botão aparecer.",
+  "nota": "Dock prático da esquerda para a direita (inicial, Brave, Configurações, Terminal e programas adicionados com adicionar/remover), Música, Calculadora, Clima e Calendário movimentáveis e redimensionáveis, Plank removido (megaos-shell 1.5.2). Reinicie ou saia e entre de novo para concluir.",
   "reiniciar": true,
   "pacotes": [
     {
       "nome": "megaos-shell",
-      "versao": "1.5.1",
-      "arquivo": "packages/megaos-shell_1.5.1_all.deb",
-      "tamanho": 517740,
-      "sha256": "f29d4ab4fcfe41b2db32fa7ed7794fcc7b6682f53cdfc77838574981c99eea62",
-      "descricao": "Dock e status do MegaOS com botão inicial oficial"
+      "versao": "1.5.2",
+      "arquivo": "packages/megaos-shell_1.5.2_all.deb",
+      "tamanho": 528324,
+      "sha256": "b95d0978e1be1330a64e459dff2a8a8b64f6a8a4e3e33ea6351f56f9befc1ae4",
+      "descricao": "Dock prático do MegaOS e apps movimentáveis"
     },
     {
       "nome": "megaos-updater",
