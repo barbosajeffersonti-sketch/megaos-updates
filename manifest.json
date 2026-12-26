@@ -1,0 +1,17 @@
+{
+  "produto": "MegaOS",
+  "sequencia": 1,
+  "data": "2026-12-26",
+  "nota": "Primeira publicação: atualizador oficial do MegaOS (validação do canal de atualizações).",
+  "reiniciar": false,
+  "pacotes": [
+    {
+      "nome": "megaos-updater",
+      "versao": "1.0.1",
+      "arquivo": "packages/megaos-updater_1.0.1_all.deb",
+      "tamanho": 6252,
+      "sha256": "9587912405ad67135e34f4265ee681378c78ee0eece4eb9727899e9c21f9556b",
+      "descricao": "Atualizador oficial do MegaOS"
+    }
+  ]
+}
