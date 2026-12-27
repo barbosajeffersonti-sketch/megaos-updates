@@ -1,17 +1,17 @@
 {
   "produto": "MegaOS",
-  "sequencia": 4,
+  "sequencia": 5,
   "data": "2026-12-27",
-  "nota": "Modo Desempenho nas Configurações (Econômico, Equilibrado e Desempenho, persistente e reversível) e logo oficial no Sobre, login e abertura (megaos-shell 1.5.3). Reinicie ou saia e entre de novo para concluir.",
+  "nota": "Gestão simples das janelas abertas no dock: indicador com contagem, programa ativo destacado, clique para focar/minimizar, menu de janelas por programa e visão geral leve no botão ▦ para focar/fechar (megaos-shell 1.5.4). Reinicie ou saia e entre de novo para concluir.",
   "reiniciar": true,
   "pacotes": [
     {
       "nome": "megaos-shell",
-      "versao": "1.5.3",
-      "arquivo": "packages/megaos-shell_1.5.3_all.deb",
-      "tamanho": 614490,
-      "sha256": "5400874927943dad7dfcf8b4cb8dca8053356caa674e1886edc51b98c08cbc65",
-      "descricao": "Modo Desempenho, logo oficial e dock prático do MegaOS"
+      "versao": "1.5.4",
+      "arquivo": "packages/megaos-shell_1.5.4_all.deb",
+      "tamanho": 617314,
+      "sha256": "e9edbb9a1aa110452891e9452fc3cceb7520ff11bdef3b89274b8df8705a5981",
+      "descricao": "Gestão de janelas no dock, Modo Desempenho e logo do MegaOS"
     },
     {
       "nome": "megaos-updater",
