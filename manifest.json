@@ -1,25 +1,49 @@
 {
   "produto": "MegaOS",
-  "sequencia": 5,
-  "data": "2026-12-27",
-  "nota": "Gestão simples das janelas abertas no dock: indicador com contagem, programa ativo destacado, clique para focar/minimizar, menu de janelas por programa e visão geral leve no botão ▦ para focar/fechar (megaos-shell 1.5.4). Reinicie ou saia e entre de novo para concluir.",
+  "sequencia": 9,
+  "data": "2026-12-29",
+  "nota": "MegaOS 1.7 + MegaCheat 1.0.0: caderno de comandos Linux/HTB com busca, copia, anotacoes e progresso; reprodutor de musica proprio 1.0.1, favoritos OSINT do Brave com Shodan em destaque, guia de treino Shodan, ExifTool/dig/whois, menu inicial e previas do dock. Sherlock, Holehe, theHarvester, Subfinder e SpiderFoot entram em atualizacao futura.",
   "reiniciar": true,
   "pacotes": [
     {
       "nome": "megaos-shell",
-      "versao": "1.5.4",
-      "arquivo": "packages/megaos-shell_1.5.4_all.deb",
-      "tamanho": 617314,
-      "sha256": "e9edbb9a1aa110452891e9452fc3cceb7520ff11bdef3b89274b8df8705a5981",
-      "descricao": "Gestão de janelas no dock, Modo Desempenho e logo do MegaOS"
+      "versao": "1.7",
+      "arquivo": "packages/megaos-shell_1.7_all.deb",
+      "tamanho": 626794,
+      "sha256": "6aaa3129ef8ec02d4c7d9a9490d9501d6d02b3723b7ae1f03f50f45ae1cbc507",
+      "descricao": "MegaOS 1.7 menu inicial, prévias no dock, música própria e OSINT"
     },
     {
       "nome": "megaos-updater",
-      "versao": "1.0.1",
-      "arquivo": "packages/megaos-updater_1.0.1_all.deb",
-      "tamanho": 6252,
-      "sha256": "9587912405ad67135e34f4265ee681378c78ee0eece4eb9727899e9c21f9556b",
+      "versao": "1.0.2",
+      "arquivo": "packages/megaos-updater_1.0.2_all.deb",
+      "tamanho": 6858,
+      "sha256": "32ab7b59ae97ccdd35bf72bb5aa73d3eea8550ad477be14a72f6ee7cb1d921f8",
       "descricao": "Atualizador oficial do MegaOS"
+    },
+    {
+      "nome": "megacheat",
+      "versao": "1.0.0",
+      "arquivo": "packages/megacheat_1.0.0_all.deb",
+      "tamanho": 16056,
+      "sha256": "01dacdc2b03ba67988ff1ed67da32f77b9ab23d896960f46e53e7a6df751382e",
+      "descricao": "MegaCheat, caderno de comandos do MegaOS"
+    },
+    {
+      "nome": "megaos-musica",
+      "versao": "1.0.1",
+      "arquivo": "packages/megaos-musica_1.0.1_all.deb",
+      "tamanho": 14002,
+      "sha256": "b3dfd5c9ef5c092bac5f6006bc904f17a74638fab6fa480b8b61c3290356f347",
+      "descricao": "Player de música próprio do MegaOS"
+    },
+    {
+      "nome": "megaos-osint",
+      "versao": "1.0",
+      "arquivo": "packages/megaos-osint_1.0_all.deb",
+      "tamanho": 6442,
+      "sha256": "019d3c461264f16e7ac212a1526249128248bb290e8f6dc31f2bc14ac7f1d653",
+      "descricao": "MegaOS OSINT - favoritos do Brave e guia Shodan"
     }
   ]
 }
